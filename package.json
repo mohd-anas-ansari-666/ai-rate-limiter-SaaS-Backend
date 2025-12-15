@@ -1,0 +1,18 @@
+{
+  "name": "ai-rate-limiter-saas-backend",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@upstash/redis": "^1.35.8",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
